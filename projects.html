@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Projects — Yu-Jung Chung</title>
+<meta name="description" content="Research projects and publications by Yu-Jung Chung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand">Yu-Jung Chung</a>
+    <nav class="nav">
+      <a href="index.html">About</a>
+      <a href="interests.html">Research Interests &amp; Skills</a>
+      <a href="education.html">Education &amp; Experience</a>
+      <a href="projects.html" aria-current="page">Research Projects</a>
+    </nav>
+    <div class="header-controls">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">Selected Work</p>
+      <h1>Research Projects</h1>
+    </div>
+  </div>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+
+      <div class="filters">
+        <div>
+          <p class="filter-group-label">Filter by Tag</p>
+          <div class="filter-chips" id="filterChips"></div>
+        </div>
+
+        <button class="filter-reset" id="filterReset" type="button">Clear filters</button>
+      </div>
+
+      <p class="filter-empty" id="filterEmpty">No projects match the selected filters.</p>
+
+      <!--
+        Tag each project by editing its data-tags="" attribute, comma-separated.
+        Current tag vocabulary: Cognitive Psychology, Crowdsourcing, Computational Social Science,
+        Data Science, Experiment Design, Eye-tracking, Field Experiment, Human-computer Interaction,
+        Psychometrics, Social Computing, Social Science, Statistical Analysis.
+        Filter chips are auto-generated and sorted by how often each tag is used (most first).
+      -->
+      <div class="project-list" id="projectList">
+
+        <div class="project-item" data-tags="Human-computer Interaction, Cognitive Psychology, Eye-tracking, Experiment Design, Statistical Analysis">
+          <div class="project-head">
+            <h3>Video Playback Speed Adjustment for ESL Learning</h3>
+            <span class="project-date">2021 – 2024</span>
+          </div>
+          <p class="project-lab">Cognition and User Technology Lab, National Chung Cheng University</p>
+          <ul>
+            <li>Investigated gradual video-speed adjustment as a design approach for improving extensive-viewing experiences and learner performance.</li>
+            <li>Conducted an NSTC-funded undergraduate research project that later led to CHI 2024 and CHI EA 2023 publications.</li>
+          </ul>
+
+          <div class="project-pubs">
+            <p class="project-pubs-label">Related Publications</p>
+
+            <div class="pub-item">
+              <p class="pub-venue">CHI 2024</p>
+              <h4 class="pub-title">Enhancing ESL Learners' Experience and Performance through Gradual Adjustment of Video Speed during Extensive Viewing</h4>
+              <p class="pub-authors"><strong>Yu-Jung Chung</strong>, Chen-Wei Hsu, Meng-Hsun Chan, and Fu-Yin Cherng</p>
+              <p class="pub-source">Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems</p>
+              <a class="pub-link" href="https://doi.org/10.1145/3613904.3642366" target="_blank" rel="noopener">doi.org/10.1145/3613904.3642366</a>
+            </div>
+
+            <div class="pub-item">
+              <p class="pub-venue">CHI EA 2023</p>
+              <h4 class="pub-title">Enhancing ESL Learners' Experience and Performance through Gradual Adjustment of Video Speed during Extensive Viewing</h4>
+              <p class="pub-authors"><strong>Yu-Jung Chung</strong>, Chen-Wei Hsu, Meng-Hsun Chan, and Fu-Yin Cherng</p>
+              <p class="pub-source">Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems</p>
+              <a class="pub-link" href="https://doi.org/10.1145/3544549.3585804" target="_blank" rel="noopener">doi.org/10.1145/3544549.3585804</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-item" data-tags="Human-computer Interaction, Social Computing, Cognitive Psychology, Field Experiment, Experiment Design, Statistical Analysis">
+          <div class="project-head">
+            <h3>Short-Form Videos and Sustained Attention</h3>
+            <span class="project-date">2023 – 2025</span>
+          </div>
+          <p class="project-lab">Cognition and User Technology Lab, National Chung Cheng University</p>
+          <ul>
+            <li>Examined the relationship between short-form video viewing and sustained attention through an HCI and media psychology lens.</li>
+            <li>Supported study design, experimental procedures, and analysis for a CHI EA 2024 publication.</li>
+          </ul>
+
+          <div class="project-pubs">
+            <p class="project-pubs-label">Related Publications</p>
+
+            <div class="pub-item">
+              <p class="pub-venue">CHI EA 2024</p>
+              <h4 class="pub-title">Understanding the Effects of Short-Form Videos on Sustained Attention</h4>
+              <p class="pub-authors"><strong>Yu-Jung Chung*</strong>, Bei-Hong Lin*, Hao-Yuan Cheng, Yu-Ting Yen, Ching-Chuan Li, and Fu-Yin Cherng</p>
+              <p class="pub-source">Extended Abstracts of the 2024 CHI Conference on Human Factors in Computing Systems</p>
+              <a class="pub-link" href="https://doi.org/10.1145/3613905.3651018" target="_blank" rel="noopener">doi.org/10.1145/3613905.3651018</a>
+            </div>
+            <p class="asterisk-note">* Equal contribution</p>
+          </div>
+        </div>
+
+        <div class="project-item" data-tags="Computational Social Science, Data Science, Social Science, Social Computing, Crowdsourcing, Psychometrics, Statistical Analysis">
+          <div class="project-head">
+            <h3>Gender-Based Harmful Memes and Crowdsourced Pair Comparison</h3>
+            <span class="project-date">2023 – 2025</span>
+          </div>
+          <p class="project-lab">Digital Society Lab, National Chung Cheng University</p>
+          <ul>
+            <li>Designed a crowdsourcing experiment to evaluate gender-based harmful memes using pair-comparison methods.</li>
+            <li>Compared Likert-scale ratings, classical models, and advanced paired-comparison models from psychometric and computational perspectives.</li>
+          </ul>
+        </div>
+
+        <div class="project-item" data-tags="Computational Social Science, Data Science, Social Science, Social Computing, Statistical Analysis">
+          <div class="project-head">
+            <h3>Social Media and Gender-Based Harmful Speech: Understanding Hostile Sexism on Taiwan's Dcard Platform</h3>
+            <span class="project-date">2022 – 2023</span>
+          </div>
+          <p class="project-lab">Digital Society Lab, National Chung Cheng University</p>
+          <ul>
+            <li>Scraped and analyzed posts from Dcard, one of Taiwan's largest online communities, using large language models to identify patterns of hostile sexism.</li>
+            <li>Joined the lab after excelling in a graduate-level Social Media Mining course, contributing to its broader research on gender-based harm online.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Yu-Jung Chung.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
