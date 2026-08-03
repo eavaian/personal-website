@@ -577,6 +577,103 @@ a:hover { color: var(--color-accent-light); }
 
 .bio + .bio { margin-top: 16px; }
 
+/* Research focus (about page) */
+.research-focus {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.focus-block {
+  padding: 24px 22px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.focus-block h3 {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.focus-tagline {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--color-accent);
+  margin: 0 0 10px;
+}
+
+.focus-desc {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.focus-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.focus-list li {
+  font-size: 0.88rem;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.focus-list li:last-child { margin-bottom: 0; }
+
+.focus-block .tag-list li { font-size: 0.82rem; padding: 6px 12px; }
+
+.focus-block-wide { grid-column: 1 / -1; }
+
+.focus-subhead {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin: 0 0 10px;
+}
+
+.focus-subhead + .venue-list,
+.focus-subhead + .tag-list { margin-bottom: 0; }
+
+.venue-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.venue-list li {
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-bg-alt);
+}
+
+.venue-name {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-accent);
+  margin-bottom: 4px;
+}
+
+.venue-full {
+  display: block;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
 /* Skills */
 .skills-grid {
   display: grid;
@@ -683,6 +780,8 @@ a:hover { color: var(--color-accent-light); }
   }
 
   .skills-grid { grid-template-columns: 1fr; }
+  .research-focus { grid-template-columns: 1fr; }
+  .venue-list { grid-template-columns: 1fr; }
 
   .page-header { padding: 48px 24px 32px; }
   .page-header h1 { font-size: 1.7rem; }
@@ -690,4 +789,5 @@ a:hover { color: var(--color-accent-light); }
 
 @media (max-width: 900px) and (min-width: 721px) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .venue-list { grid-template-columns: repeat(2, 1fr); }
 }
