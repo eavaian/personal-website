@@ -1,148 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yu-Jung Chung</title>
-<meta name="description" content="Yu-Jung Chung — HCI researcher, M.S. student at National Yang Ming Chiao Tung University.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yu-Jung Chung</title>
+  <meta name="description" content="Yu-Jung Chung is an M.S. student at National Yang Ming Chiao Tung University studying audio, video and interpersonal relationships through computational methods.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
-<body>
-
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="index.html" class="brand">Yu-Jung Chung</a>
-    <nav class="nav">
+    <a href="index.html" class="brand"><img src="assets/mark.svg" width="36" height="36" alt="">Yu-Jung Chung</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="site-nav" aria-expanded="false" hidden>
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" aria-label="Main">
       <a href="index.html" aria-current="page">About</a>
-      <a href="interests.html">Research Interests &amp; Skills</a>
-      <a href="education.html">Education &amp; Experience</a>
-      <a href="projects.html">Research Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html">Research</a>
+      <a href="education.html">Experience</a>
+      <a href="assets/CV.pdf" target="_blank" rel="noopener" class="external" aria-label="CV (PDF, opens in a new tab)">CV</a>
     </nav>
-    <div class="header-controls">
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
   </div>
 </header>
 
-<main id="top">
-
-  <section class="hero wrap">
-    <div class="hero-text">
-      <p class="eyebrow">Human-Computer Interaction &middot; Social Computing</p>
-      <h1>Yu-Jung Chung</h1>
-      <p class="lede">
-        I study how everyday technology — especially video and short-form video platforms — shapes the
-        way people live and connect, and how computational methods can help us understand those effects.
-      </p>
-      <div class="hero-links">
-        <a class="btn btn-primary" href="assets/CV.pdf" target="_blank" rel="noopener">Download CV</a>
-        <a class="btn btn-outline" href="https://scholar.google.com/citations?user=lydqIiYAAAAJ&amp;hl=zh-TW" target="_blank" rel="noopener">Google Scholar</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/yu-jung-chung/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-outline" href="https://medium.com/@eavaian0623" target="_blank" rel="noopener">Medium</a>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <p class="eyebrow">Human-Computer Interaction <span>·</span> Social Computing</p>
+      <h1 id="name">Yu-Jung Chung</h1>
+      <p class="affiliation">M.S. Student <span>·</span> National Yang Ming Chiao Tung University</p>
+      <p class="lede">I study how people use audio and video in everyday life and how technology shapes their relationships. I use computational methods to explore patterns in online interactions.</p>
+      <div class="profiles">
+        <a class="download" href="assets/CV.pdf" download="Yu-Jung-Chung-CV.pdf">
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/>
+          </svg>Download CV
+        </a>
+        <a href="https://scholar.google.com/citations?user=lydqIiYAAAAJ&amp;hl=zh-TW" target="_blank" rel="noopener" class="external">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/yu-jung-chung/" target="_blank" rel="noopener" class="external">LinkedIn</a>
       </div>
     </div>
+    <img class="signal" src="assets/signal.svg" width="500" height="300" alt="">
   </section>
 
-  <section class="section" id="about">
-    <div class="wrap">
+  <div class="intro">
+    <section id="about">
       <h2>About Me</h2>
-      <p class="bio">
-        I'm a student and junior researcher working at the intersection of Human–Computer Interaction (HCI), Social Computing, and Computational Social Science. 
-        My research examines how people form, misinterpret, and repair social connections through everyday technologies. I study topics such as how short-form video platforms influence sustained attention and intimacy in close relationships, how hostile language propagates across online communities like Dcard, and how computational and crowdsourced methods can help us better understand these social dynamics.
-      </p>
-      <p class="bio">
-        I am currently an M.S. student in Computer Science and Information Engineering at National Yang Ming Chiao Tung University, advised by Prof. Dennis Wang, and preparing to pursue a Ph.D. My long-term goal is to build a research career at the intersection of Human-Computer Interaction, Social Computing, and Computational Social Science, studying how digital platforms shape human collaboration, online communities, and knowledge production, and using computational methods to help design better social technologies.
-      </p>
+      <p>I earned degrees in computer science and psychology at National Chung Cheng University. My work on video, learning and attention led to <a href="publications.html">two CHI 2024 publications</a>. At NYCU, I study computer science with Prof. Dennis Wang and plan to pursue a Ph.D. and an academic career.</p>
+      <a class="next" href="education.html">Education &amp; experience</a>
+    </section>
+    <section id="current">
+      <h2>Current Research</h2>
+      <p>When a friend sends a short video, do they expect a reply? My master’s research explores what people mean when they share a clip, how the recipient interprets it, and how they navigate mismatched expectations in close relationships.</p>
+      <a class="next" href="projects.html#sharing">Explore the project</a>
+    </section>
+  </div>
 
-      <div class="research-focus">
-        <div class="focus-block">
-          <h3>Research Identity &amp; Focus</h3>
-          <p class="focus-tagline">Human-Computer Interaction &times; Social Computing &times; Computational Social Science</p>
-          <p class="focus-desc">Understanding how digital technologies and platforms shape human collaboration, online communities, and knowledge production.</p>
-        </div>
-
-        <div class="focus-block">
-          <h3>Research Questions</h3>
-          <ul class="focus-list">
-            <li>How do online communities develop norms, governance structures, and collective behaviors?</li>
-            <li>How can computational methods help us understand and design better social technologies?</li>
-            <li>How do digital platforms enable or constrain human collaboration and knowledge creation?</li>
-          </ul>
-        </div>
-
-        <div class="focus-block">
-          <h3>Methodological Identity</h3>
-          <ul class="tag-list">
-            <li>Human-Computer Interaction (HCI)</li>
-            <li>Computational Social Science (CSS)</li>
-            <li>Machine Learning / NLP</li>
-            <li>Large-scale behavioral data analysis</li>
-            <li>Mixed methods (qualitative + quantitative)</li>
-          </ul>
-        </div>
-
-        <div class="focus-block">
-          <h3>Target Venues</h3>
-          <ul class="venue-list">
-            <li>
-              <span class="venue-name">ACM CSCW</span>
-              <span class="venue-full">Computer-Supported Cooperative Work and Social Computing</span>
-            </li>
-            <li>
-              <span class="venue-name">ACM CHI</span>
-              <span class="venue-full">Human Factors in Computing Systems</span>
-            </li>
-            <li>
-              <span class="venue-name">ICWSM</span>
-              <span class="venue-full">International AAAI Conference on Web and Social Media</span>
-            </li>
-          </ul>
+  <section class="block" id="publications">
+    <div class="section-head">
+      <h2>Selected Publications</h2>
+      <a class="next" href="publications.html">All publications</a>
+    </div>
+    <article class="paper" id="esl-2024">
+      <img src="assets/playback.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta"><strong>CHI 2024</strong><span>Full paper</span></p>
+        <h3><a href="https://doi.org/10.1145/3613904.3642366" target="_blank" rel="noopener">Enhancing ESL Learners’ Experience and Performance through Gradual Adjustment of Video Speed during Extensive Viewing</a></h3>
+        <p class="authors"><strong>Yu-Jung Chung</strong>, Chen-Wei Hsu, Meng-Hsun Chan, and Fu-Yin Cherng</p>
+        <div class="actions">
+          <a class="external" href="https://doi.org/10.1145/3613904.3642366" aria-label="Read CHI 2024 paper on ACM Digital Library" target="_blank" rel="noopener">Read paper</a>
+          <a href="projects.html#playback">Related project</a>
         </div>
       </div>
-    </div>
+    </article>
+
+    <article class="paper" id="attention-2024">
+      <img src="assets/attention.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta"><strong>CHI EA 2024</strong><span>Late-breaking work</span></p>
+        <h3><a href="https://doi.org/10.1145/3613905.3651018" target="_blank" rel="noopener">Understanding the Effects of Short-Form Videos on Sustained Attention</a></h3>
+        <p class="authors">Bei-Hong Lin*, <strong>Yu-Jung Chung*</strong>, Hao-Yuan Cheng, Yu-Ting Yen, Ching-Chuan Li, and Fu-Yin Cherng</p>
+        <p class="equal">* Equal contribution</p>
+        <div class="actions">
+          <a class="external" href="https://doi.org/10.1145/3613905.3651018" aria-label="Read CHI EA 2024 paper on ACM Digital Library" target="_blank" rel="noopener">Read paper</a>
+          <a href="projects.html#attention">Related project</a>
+        </div>
+      </div>
+    </article>
   </section>
 
-  <section class="section alt" id="news">
-    <div class="wrap">
-      <h2>News</h2>
-      <ul class="news-list">
-        <li>
-          <span class="news-date">Feb 2026</span>
-          <span class="news-text">Become a graduate student at National Yang Ming Chiao Tung University, Taiwan.</span>
-        </li>
-        <li>
-          <span class="news-date">Jun 2025</span>
-          <span class="news-text">Become a full-time research assistant at Academia Sinica, Taiwan.</span>
-        </li>
-        <li>
-          <span class="news-date">May 2024</span>
-          <span class="news-text">1 full paper and 1 late-breaking work published at CHI 2024 (Honolulu, USA).</span>
-        </li>
-        <li>
-          <span class="news-date">Jan 2024</span>
-          <span class="news-text">Graduated from National Chung Cheng University.</span>
-        </li>
-        <li>
-          <span class="news-date">Aug 2023</span>
-          <span class="news-text">Work as a Student volunteer at TAICHI 2023.</span>
-        </li>
-      </ul>
-    </div>
+  <section class="block" id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time datetime="2026-02">Feb 2026</time><span>Started my master’s at National Yang Ming Chiao Tung University.</span></li>
+      <li><time datetime="2025-06">Jun 2025</time><span>Joined Academia Sinica as a full-time research assistant.</span></li>
+      <li><time datetime="2024-05">May 2024</time><span>Published <a href="publications.html#esl-2024">a full paper</a> and <a href="publications.html#attention-2024">a late-breaking work</a> at CHI 2024 in Honolulu.</span></li>
+      <li><time datetime="2024-01">Jan 2024</time><span>Graduated from National Chung Cheng University.</span></li>
+      <li><time datetime="2023-08">Aug 2023</time><span>Served as a student volunteer at TAICHI 2023.</span></li>
+    </ul>
   </section>
-
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; <span id="year"></span> Yu-Jung Chung.</p>
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year">2026</span> Yu-Jung Chung</span>
+    <a href="interests.html">Interests &amp; skills</a>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
-
-<script src="script.js"></script>
 </body>
 </html>

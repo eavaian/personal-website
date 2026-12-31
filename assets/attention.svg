@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none">
+  <title>A stream of short videos and an eye representing sustained attention</title>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#155761" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#e7f5f3" d="M0 0h320v192H0z"/>
+  <path fill="url(#grid)" d="M18 18h284v156H18z"/>
+  <g stroke="#155761" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+    <g transform="translate(55 42) rotate(-12 34 52)">
+      <rect width="65" height="105" rx="8" fill="#b7dcd9"/>
+      <path d="M8 90h43"/>
+    </g>
+    <rect x="82" y="35" width="69" height="116" rx="8" fill="#ddf6f2"/>
+    <rect x="107" y="26" width="77" height="136" rx="10" fill="#155761"/>
+    <rect x="112" y="33" width="67" height="114" rx="6" fill="#fff" stroke="none"/>
+    <path d="M121 127h39m-39 9h24" stroke="#69c0b6" stroke-width="3.5"/>
+    <circle cx="146" cy="82" r="22" fill="#e7f5f3" stroke="none"/>
+    <path d="M141 73l14 9-14 9Z" fill="#155761"/>
+    <path d="M140 154h12" stroke="#fff"/>
+    <circle cx="222" cy="94" r="52" fill="#e7f5f3" stroke-dasharray="2 6" stroke-width="1.6"/>
+    <path d="M178 94q44-53 88 0-44 53-88 0Z" fill="white"/>
+    <circle cx="222" cy="94" r="18" fill="#69c0b6"/>
+    <circle cx="222" cy="94" r="8" fill="#155761"/>
+    <circle cx="228" cy="88" r="4" fill="white" stroke="none"/>
+    <path d="M222 53v-8m0 90v8m-27-78-5-7m59 7 5-7"/>
+  </g>
+</svg>

@@ -1,112 +1,56 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const navToggle = document.getElementById("navToggle");
-const nav = document.querySelector(".nav");
+const menu = document.getElementById("site-nav");
+const toggle = document.getElementById("navToggle");
+toggle.hidden = false;
 
-navToggle.addEventListener("click", () => {
-  const isOpen = nav.classList.toggle("open");
-  navToggle.setAttribute("aria-expanded", isOpen);
-});
-
-nav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("open");
-    navToggle.setAttribute("aria-expanded", "false");
-  });
-});
-
-// Project filters (projects.html only)
-const filterChipsContainer = document.getElementById("filterChips");
-const projectItems = document.querySelectorAll(".project-item[data-tags]");
-const filterReset = document.getElementById("filterReset");
-const filterEmpty = document.getElementById("filterEmpty");
-
-function normalizeTag(tag) {
-  return tag.trim().toLowerCase().replace(/\s+/g, "-");
+function setMenu(open) {
+  toggle.setAttribute("aria-expanded", String(open));
+  menu.classList.toggle("open", open);
 }
 
-function getProjectTags(item) {
-  return item.dataset.tags
-    .split(",")
-    .map((tag) => tag.trim())
-    .filter(Boolean);
-}
-
-const PINNED_TAGS = [
-  "human-computer-interaction",
-  "social-computing",
-  "computational-social-science",
-];
-
-if (filterChipsContainer && projectItems.length) {
-  const tagLabels = new Map();
-  const tagCounts = new Map();
-
-  projectItems.forEach((item) => {
-    getProjectTags(item).forEach((tag) => {
-      const key = normalizeTag(tag);
-      if (!key) return;
-      if (!tagLabels.has(key)) tagLabels.set(key, tag);
-      tagCounts.set(key, (tagCounts.get(key) || 0) + 1);
-    });
-  });
-
-  const sortedTags = [...tagLabels.entries()].sort((a, b) => {
-    const pinnedDiff = PINNED_TAGS.indexOf(a[0]) === -1
-      ? PINNED_TAGS.length
-      : PINNED_TAGS.indexOf(a[0]);
-    const pinnedDiffB = PINNED_TAGS.indexOf(b[0]) === -1
-      ? PINNED_TAGS.length
-      : PINNED_TAGS.indexOf(b[0]);
-    if (pinnedDiff !== pinnedDiffB) return pinnedDiff - pinnedDiffB;
-
-    const countDiff = tagCounts.get(b[0]) - tagCounts.get(a[0]);
-    return countDiff !== 0 ? countDiff : a[1].localeCompare(b[1]);
-  });
-
-  sortedTags.forEach(([key, label]) => {
-    const chip = document.createElement("button");
-    chip.type = "button";
-    chip.className = "filter-chip";
-    chip.dataset.tag = key;
-    chip.textContent = label;
-    filterChipsContainer.appendChild(chip);
-  });
-
-  const activeTags = new Set();
-
-  function updateProjects() {
-    let anyVisible = false;
-    projectItems.forEach((item) => {
-      const tags = getProjectTags(item).map(normalizeTag);
-      const isMatch = activeTags.size === 0 || tags.some((tag) => activeTags.has(tag));
-      item.classList.toggle("is-hidden", !isMatch);
-      if (isMatch) anyVisible = true;
-    });
-    if (filterEmpty) filterEmpty.classList.toggle("is-visible", !anyVisible);
+toggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+document.addEventListener("click", (event) => {
+  if (!toggle.contains(event.target)) setMenu(false);
+});
+document.addEventListener("focusin", (event) => {
+  if (!menu.contains(event.target) && event.target !== toggle) setMenu(false);
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menu.classList.contains("open")) {
+    setMenu(false);
+    toggle.focus();
   }
+});
 
-  filterChipsContainer.addEventListener("click", (event) => {
-    const chip = event.target.closest(".filter-chip");
-    if (!chip) return;
-    const tag = chip.dataset.tag;
-    if (activeTags.has(tag)) {
-      activeTags.delete(tag);
-      chip.classList.remove("active");
-    } else {
-      activeTags.add(tag);
-      chip.classList.add("active");
+const filters = document.querySelector(".filters");
+if (filters) {
+  const buttons = filters.querySelectorAll("[data-filter]");
+  const projects = document.querySelectorAll("[data-topics]");
+  const status = document.getElementById("result-count");
+
+  function filterProjects(topic) {
+    let count = 0;
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(button.dataset.filter === topic));
     }
-    updateProjects();
-  });
-
-  if (filterReset) {
-    filterReset.addEventListener("click", () => {
-      activeTags.clear();
-      filterChipsContainer.querySelectorAll(".filter-chip").forEach((chip) => {
-        chip.classList.remove("active");
-      });
-      updateProjects();
-    });
+    for (const project of projects) {
+      project.hidden = topic !== "all" && !project.dataset.topics.split(" ").includes(topic);
+      if (!project.hidden) count++;
+    }
+    status.textContent = count === 1 ? "1 project" : count + " projects";
   }
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => filterProjects(button.dataset.filter));
+  }
+  // An incoming publication link should reveal its project even after filtering.
+  window.addEventListener("hashchange", () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches("[data-topics][hidden]")) {
+      filterProjects("all");
+      target.scrollIntoView();
+    }
+  });
+  filters.hidden = false;
 }

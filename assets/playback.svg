@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none">
+  <title>A playback speed control and a gradual increase in speed</title>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#214f86" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#eaf2fc" d="M0 0h320v192H0z"/>
+  <path fill="url(#grid)" d="M18 18h284v156H18z"/>
+  <g stroke="#214f86" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+    <rect x="55" y="35" width="202" height="123" rx="8" fill="white"/>
+    <path d="M64 35h184q9 0 9 9v9H55v-9q0-9 9-9Z" fill="#214f86"/>
+    <path d="M67 44h1m7 0h1m7 0h1" stroke="#fff" stroke-width="4"/>
+    <circle cx="114" cy="95" r="26" fill="#eaf2fc" stroke="none"/>
+    <path d="M108 84l17 11-17 11Z" fill="#214f86"/>
+    <path d="M78 136h158" stroke="#a8bed7" stroke-width="4"/>
+    <path d="M78 136h63" stroke-width="4"/>
+    <circle cx="142" cy="136" r="5" fill="#214f86"/>
+    <rect x="166" y="64" width="113" height="62" rx="6" fill="#214f86"/>
+    <path d="M181 111h16c29 0 32-31 54-31h11" stroke="#8ee3de" stroke-width="3.6"/>
+    <path d="M181 79v32h82" stroke="white" stroke-dasharray="2 5" stroke-width="1.5"/>
+    <circle cx="224" cy="96" r="4.2" fill="white" stroke="none"/>
+  </g>
+</svg>

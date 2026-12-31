@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none">
+  <title>Direct and gradual playback speed changes compared side by side</title>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#3a477e" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#eff0fb" d="M0 0h320v192H0z"/>
+  <path fill="url(#grid)" d="M18 18h284v156H18z"/>
+  <g stroke="#3a477e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+    <rect x="39" y="43" width="112" height="106" rx="7" fill="white"/>
+    <rect x="169" y="43" width="112" height="106" rx="7" fill="white"/>
+    <path d="M54 114h38V71h43m49 43h14c25 0 29-43 53-43h15" stroke-width="4.5" stroke="#637bc6"/>
+    <path d="M54 128h81m49 0h82" opacity=".4"/>
+    <circle cx="92" cy="71" r="4.5" fill="#3a477e"/>
+    <circle cx="224" cy="93" r="4.5" fill="#3a477e"/>
+    <circle cx="160" cy="94" r="17" fill="#3a477e"/>
+    <path d="M156 87l10 7-10 7z" fill="white" stroke="white"/>
+  </g>
+</svg>

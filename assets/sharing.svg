@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none">
+  <title>Two conversations connected by a shared video</title>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#1c4f73" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#e5f3f6" d="M0 0h320v192H0z"/>
+  <path fill="url(#grid)" d="M18 18h284v156H18z"/>
+  <g stroke="#1c4f73" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+    <path d="M76 99C42 18 172 10 213 59m36 32c40 78-106 92-138 45" stroke-dasharray="4 7" stroke-width="2"/>
+    <path d="M46 52h72q9 0 9 9v43q0 9-9 9H77l-20 16v-16H46q-9 0-9-9V61q0-9 9-9Z" fill="#fff"/>
+    <path d="M54 75h52m-52 14h32" stroke="#319b9c" stroke-width="5"/>
+    <path d="M201 71h72q9 0 9 9v45q0 9-9 9h-10v16l-20-16h-42q-9 0-9-9V80q0-9 9-9Z" fill="white"/>
+    <path d="M223 103h.1m14 0h.1m14 0h.1" stroke="#319b9c" stroke-width="8"/>
+    <g transform="rotate(-10 160 96)">
+      <rect x="117" y="64" width="85" height="64" rx="8" fill="#1c4f73"/>
+      <path d="M151 81l23 15-23 15Z" fill="#fff" stroke="#fff"/>
+    </g>
+    <path d="M132 35l37 5-12 8-6 11-3-13Z" fill="#fff" stroke-width="2"/>
+  </g>
+</svg>

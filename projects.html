@@ -1,159 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Projects — Yu-Jung Chung</title>
-<meta name="description" content="Research projects and publications by Yu-Jung Chung.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Projects — Yu-Jung Chung</title>
+  <meta name="description" content="Yu-Jung Chung’s projects on short video sharing, language learning, sustained attention and online communities.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
-<body>
-
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="index.html" class="brand">Yu-Jung Chung</a>
-    <nav class="nav">
+    <a href="index.html" class="brand"><img src="assets/mark.svg" width="36" height="36" alt="">Yu-Jung Chung</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="site-nav" aria-expanded="false" hidden>
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" aria-label="Main">
       <a href="index.html">About</a>
-      <a href="interests.html">Research Interests &amp; Skills</a>
-      <a href="education.html">Education &amp; Experience</a>
-      <a href="projects.html" aria-current="page">Research Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html" aria-current="page">Research</a>
+      <a href="education.html">Experience</a>
+      <a href="assets/CV.pdf" target="_blank" rel="noopener" class="external" aria-label="CV (PDF, opens in a new tab)">CV</a>
     </nav>
-    <div class="header-controls">
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
   </div>
 </header>
 
-<main>
-
-  <div class="page-header">
-    <div class="wrap">
-      <p class="eyebrow">Selected Work</p>
-      <h1>Research Projects</h1>
-    </div>
+<main class="wrap" id="main">
+  <div class="page-head">
+    <h1>Research</h1>
+    <nav class="subnav" aria-label="Research">
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="interests.html">Interests &amp; Skills</a>
+    </nav>
   </div>
 
-  <section class="section" id="projects">
-    <div class="wrap">
-
-      <div class="filters">
-        <div>
-          <p class="filter-group-label">Filter by Tag</p>
-          <div class="filter-chips" id="filterChips"></div>
-        </div>
-
-        <button class="filter-reset" id="filterReset" type="button">Clear filters</button>
-      </div>
-
-      <p class="filter-empty" id="filterEmpty">No projects match the selected filters.</p>
-
-      <!--
-        Tag each project by editing its data-tags="" attribute, comma-separated.
-        Current tag vocabulary: Cognitive Psychology, Crowdsourcing, Computational Social Science,
-        Data Science, Experiment Design, Eye-tracking, Field Experiment, Human-computer Interaction,
-        Psychometrics, Social Computing, Social Science, Statistical Analysis.
-        Filter chips are auto-generated and sorted by how often each tag is used (most first).
-      -->
-      <div class="project-list" id="projectList">
-
-        <div class="project-item" data-tags="Human-computer Interaction, Cognitive Psychology, Eye-tracking, Experiment Design, Statistical Analysis">
-          <div class="project-head">
-            <h3>Video Playback Speed Adjustment for ESL Learning</h3>
-            <span class="project-date">2021 – 2024</span>
-          </div>
-          <p class="project-lab">Cognition and User Technology Lab, National Chung Cheng University</p>
-          <ul>
-            <li>Investigated gradual video-speed adjustment as a design approach for improving extensive-viewing experiences and learner performance.</li>
-            <li>Conducted an NSTC-funded undergraduate research project that later led to CHI 2024 and CHI EA 2023 publications.</li>
-          </ul>
-
-          <div class="project-pubs">
-            <p class="project-pubs-label">Related Publications</p>
-
-            <div class="pub-item">
-              <p class="pub-venue">CHI 2024</p>
-              <h4 class="pub-title">Enhancing ESL Learners' Experience and Performance through Gradual Adjustment of Video Speed during Extensive Viewing</h4>
-              <p class="pub-authors"><strong>Yu-Jung Chung</strong>, Chen-Wei Hsu, Meng-Hsun Chan, and Fu-Yin Cherng</p>
-              <p class="pub-source">Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems</p>
-              <a class="pub-link" href="https://doi.org/10.1145/3613904.3642366" target="_blank" rel="noopener">doi.org/10.1145/3613904.3642366</a>
-            </div>
-
-            <div class="pub-item">
-              <p class="pub-venue">CHI EA 2023</p>
-              <h4 class="pub-title">Enhancing ESL Learners' Experience and Performance through Gradual Adjustment of Video Speed during Extensive Viewing</h4>
-              <p class="pub-authors"><strong>Yu-Jung Chung</strong>, Chen-Wei Hsu, Meng-Hsun Chan, and Fu-Yin Cherng</p>
-              <p class="pub-source">Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems</p>
-              <a class="pub-link" href="https://doi.org/10.1145/3544549.3585804" target="_blank" rel="noopener">doi.org/10.1145/3544549.3585804</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-item" data-tags="Human-computer Interaction, Social Computing, Cognitive Psychology, Field Experiment, Experiment Design, Statistical Analysis">
-          <div class="project-head">
-            <h3>Short-Form Videos and Sustained Attention</h3>
-            <span class="project-date">2023 – 2025</span>
-          </div>
-          <p class="project-lab">Cognition and User Technology Lab, National Chung Cheng University</p>
-          <ul>
-            <li>Examined the relationship between short-form video viewing and sustained attention through an HCI and media psychology lens.</li>
-            <li>Supported study design, experimental procedures, and analysis for a CHI EA 2024 publication.</li>
-          </ul>
-
-          <div class="project-pubs">
-            <p class="project-pubs-label">Related Publications</p>
-
-            <div class="pub-item">
-              <p class="pub-venue">CHI EA 2024</p>
-              <h4 class="pub-title">Understanding the Effects of Short-Form Videos on Sustained Attention</h4>
-              <p class="pub-authors"><strong>Yu-Jung Chung*</strong>, Bei-Hong Lin*, Hao-Yuan Cheng, Yu-Ting Yen, Ching-Chuan Li, and Fu-Yin Cherng</p>
-              <p class="pub-source">Extended Abstracts of the 2024 CHI Conference on Human Factors in Computing Systems</p>
-              <a class="pub-link" href="https://doi.org/10.1145/3613905.3651018" target="_blank" rel="noopener">doi.org/10.1145/3613905.3651018</a>
-            </div>
-            <p class="asterisk-note">* Equal contribution</p>
-          </div>
-        </div>
-
-        <div class="project-item" data-tags="Computational Social Science, Data Science, Social Science, Social Computing, Crowdsourcing, Psychometrics, Statistical Analysis">
-          <div class="project-head">
-            <h3>Gender-Based Harmful Memes and Crowdsourced Pair Comparison</h3>
-            <span class="project-date">2023 – 2025</span>
-          </div>
-          <p class="project-lab">Digital Society Lab, National Chung Cheng University</p>
-          <ul>
-            <li>Designed a crowdsourcing experiment to evaluate gender-based harmful memes using pair-comparison methods.</li>
-            <li>Compared Likert-scale ratings, classical models, and advanced paired-comparison models from psychometric and computational perspectives.</li>
-          </ul>
-        </div>
-
-        <div class="project-item" data-tags="Computational Social Science, Data Science, Social Science, Social Computing, Statistical Analysis">
-          <div class="project-head">
-            <h3>Social Media and Gender-Based Harmful Speech: Understanding Hostile Sexism on Taiwan's Dcard Platform</h3>
-            <span class="project-date">2022 – 2023</span>
-          </div>
-          <p class="project-lab">Digital Society Lab, National Chung Cheng University</p>
-          <ul>
-            <li>Scraped and analyzed posts from Dcard, one of Taiwan's largest online communities, using large language models to identify patterns of hostile sexism.</li>
-            <li>Joined the lab after excelling in a graduate-level Social Media Mining course, contributing to its broader research on gender-based harm online.</li>
-          </ul>
-        </div>
-
-      </div>
+  <section id="projects" aria-label="Research projects">
+    <div class="filters" role="group" aria-label="Filter projects by topic" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="video" aria-pressed="false">Video</button>
+      <button type="button" data-filter="relationships" aria-pressed="false">Relationships</button>
+      <button type="button" data-filter="computational" aria-pressed="false">Online communities</button>
     </div>
-  </section>
+    <p class="sr-only" role="status" id="result-count"></p>
+    <article id="sharing" class="project" data-topics="video relationships">
+      <img src="assets/sharing.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta">Current</p>
+        <h2>Sharing Short Videos in Close Relationships</h2>
+        <p class="lab">National Yang Ming Chiao Tung University · M.S. thesis in progress</p>
+        <p>Sharing a clip can be a way to say hello or an invitation to talk. I study how people interpret the same gesture differently, what happens when a reply falls short of someone’s expectations, and how people maintain close relationships over time.</p>
+        <div class="actions">
+          <a class="next" href="education.html#education">Thesis &amp; advisor</a>
+        </div>
+      </div>
+    </article>
 
+    <article id="playback" class="project" data-topics="video">
+      <img src="assets/playback.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta">2021 – 2024</p>
+        <h2>Video Playback Speed Adjustment for ESL Learning</h2>
+        <p class="lab">Cognition and User Technology Lab, National Chung Cheng University</p>
+        <p>I investigated how gradually changing video playback speed affects the experience and performance of people learning English as a second language. This NSTC-funded undergraduate project led to two CHI publications.</p>
+        <div class="actions">
+          <a href="publications.html#esl-2024">CHI 2024 paper</a>
+          <a href="publications.html#esl-2023">CHI EA 2023 abstract</a>
+        </div>
+      </div>
+    </article>
+
+    <article id="attention" class="project" data-topics="video">
+      <img src="assets/attention.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta">2023 – 2026</p>
+        <h2>Short-Form Videos and Sustained Attention</h2>
+        <p class="lab">Cognition and User Technology Lab, National Chung Cheng University</p>
+        <p>I helped design and run a study on the relationship between short-form video viewing and sustained attention. I also contributed to the analysis, drawing on human-computer interaction and media psychology.</p>
+        <div class="actions">
+          <a href="publications.html#attention-2024">CHI EA 2024 abstract</a>
+        </div>
+      </div>
+    </article>
+
+    <article id="comparison" class="project" data-topics="computational">
+      <img src="assets/comparison.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta">2023 – 2025</p>
+        <h2>Gender-Based Harmful Memes and Crowdsourced Pair Comparison</h2>
+        <p class="lab">Digital Society and Security Lab, National Chung Cheng University</p>
+        <p>I designed a crowdsourcing experiment in which participants compared pairs of memes for gender-based harm. I compared Likert-scale ratings with classical and advanced paired-comparison models to study how the choice of measurement affects judgments.</p>
+      </div>
+    </article>
+
+    <article id="discussion" class="project" data-topics="computational">
+      <img src="assets/discussion.svg" width="320" height="192" alt="">
+      <div>
+        <p class="meta">2022 – 2023</p>
+        <h2>Social Media and Gender-Based Harmful Speech: Understanding Hostile Sexism on Taiwan’s Dcard Platform</h2>
+        <p class="lab">Digital Society and Security Lab, National Chung Cheng University</p>
+        <p>After a graduate course in social media mining, I joined the lab to study gender-based harm online. I collected posts from Dcard, a large Taiwanese online community, and used large language models to identify patterns of hostile sexism.</p>
+      </div>
+    </article>
+  </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; <span id="year"></span> Yu-Jung Chung.</p>
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year">2026</span> Yu-Jung Chung</span>
+    <a href="interests.html">Interests &amp; skills</a>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
-
-<script src="script.js"></script>
 </body>
 </html>

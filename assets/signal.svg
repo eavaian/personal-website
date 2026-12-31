@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" fill="none">
+  <title>Audio waves, shared video and conversation</title>
+  <defs>
+    <linearGradient id="blue">
+      <stop stop-color="#2c95b0" stop-opacity="0"/>
+      <stop offset=".17" stop-color="#2c95b0"/>
+      <stop offset=".52" stop-color="#195387"/>
+      <stop offset=".82" stop-color="#346cae"/>
+      <stop offset="1" stop-color="#346cae" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="teal">
+      <stop stop-color="#447ec8" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#437fca"/>
+      <stop offset=".68" stop-color="#29a29e"/>
+      <stop offset="1" stop-color="#29a29e" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".9" fill="#9bb8d1"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".3" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="area"><ellipse cx="245" cy="150" rx="266" ry="155" fill="url(#fade)"/></mask>
+  </defs>
+  <path fill="url(#dots)" mask="url(#area)" d="M0 0h500v300H0z"/>
+  <g stroke="#adc4dc" stroke-width=".85">
+    <circle cx="256" cy="148" r="117" stroke-dasharray="2 5"/>
+    <circle cx="256" cy="148" r="91" opacity=".5"/>
+    <path d="M47 103l80 18 89-84 87 64 69-40 72 37-33 88-72 67-83-105-73 82-95-25 39-84 129 27 116-87 39 125-155-38-40-111m87 64 108 85 43 18m-395 14 29-13 168-57" stroke-linejoin="round"/>
+  </g>
+  <g stroke="url(#teal)" stroke-width=".98" stroke-opacity=".53">
+    <path d="M6 158C65 164 97 272 163 210S260 14 324 70S392 176 484 129"/>
+    <path d="M6 159C65 164 97 267 163 205S260 18 324 77S392 179 484 130"/>
+    <path d="M6 159C65 164 97 262 163 201S260 22 324 84S392 183 484 131"/>
+    <path d="M6 160C65 164 97 257 163 196S260 26 324 90S392 186 484 132"/>
+    <path d="M6 161C65 165 97 252 163 192S260 31 324 97S392 190 484 133"/>
+    <path d="M6 161C65 165 97 247 163 187S260 35 324 104S392 193 484 134"/>
+    <path d="M6 162C65 165 97 242 163 182S260 39 324 111S392 197 484 135"/>
+    <path d="M6 163C65 165 97 237 163 178S260 43 324 117S392 200 484 136"/>
+    <path d="M6 164C65 165 97 232 163 173S260 47 324 124S392 204 484 137"/>
+    <path d="M6 164C65 165 97 227 163 168S260 51 324 131S392 207 484 138"/>
+    <path d="M6 165C65 165 97 222 163 164S260 55 324 138S392 210 484 139"/>
+    <path d="M6 166C65 165 97 217 163 159S260 59 324 144S392 214 484 140"/>
+    <path d="M6 166C65 166 97 212 163 155S260 64 324 151S392 217 484 141"/>
+    <path d="M6 167C65 166 97 207 163 150S260 68 324 158S392 221 484 142"/>
+    <path d="M6 168C65 166 97 202 163 145S260 72 324 165S392 224 484 143"/>
+    <path d="M6 168C65 166 97 197 163 141S260 76 324 171S392 228 484 144"/>
+    <path d="M6 169C65 166 97 192 163 136S260 80 324 178S392 231 484 145"/>
+  </g>
+  <g stroke="url(#blue)" stroke-width=".97" stroke-opacity=".68">
+    <path d="M4 153C77 155 84 5 151 57S240 319 304 227S393 69 487 113"/>
+    <path d="M4 153C77 156 84 10 151 61S240 315 304 223S393 70 487 114"/>
+    <path d="M4 154C77 156 84 15 151 65S240 312 304 219S393 71 487 115"/>
+    <path d="M4 154C77 157 84 20 151 69S240 308 304 215S393 73 487 116"/>
+    <path d="M4 155C77 158 84 25 151 73S240 304 304 211S393 74 487 117"/>
+    <path d="M4 155C77 159 84 31 151 78S240 300 304 207S393 75 487 118"/>
+    <path d="M4 156C77 159 84 36 151 82S240 297 304 203S393 76 487 119"/>
+    <path d="M4 156C77 160 84 41 151 86S240 293 304 199S393 77 487 120"/>
+    <path d="M4 157C77 161 84 46 151 90S240 289 304 195S393 78 487 121"/>
+    <path d="M4 157C77 162 84 51 151 94S240 285 304 191S393 80 487 122"/>
+    <path d="M4 157C77 162 84 56 151 98S240 282 304 187S393 81 487 123"/>
+    <path d="M4 158C77 163 84 61 151 102S240 278 304 183S393 82 487 124"/>
+    <path d="M4 158C77 164 84 66 151 106S240 274 304 179S393 83 487 125"/>
+    <path d="M4 159C77 165 84 71 151 110S240 270 304 175S393 84 487 126"/>
+    <path d="M4 159C77 165 84 77 151 115S240 267 304 170S393 86 487 127"/>
+    <path d="M4 160C77 166 84 82 151 119S240 263 304 166S393 87 487 128"/>
+    <path d="M4 160C77 167 84 87 151 123S240 259 304 162S393 88 487 129"/>
+    <path d="M4 161C77 168 84 92 151 127S240 255 304 158S393 89 487 130"/>
+    <path d="M4 161C77 168 84 97 151 131S240 252 304 154S393 90 487 131"/>
+    <path d="M4 161C77 169 84 102 151 135S240 248 304 150S393 92 487 132"/>
+    <path d="M4 162C77 170 84 107 151 139S240 244 304 146S393 93 487 133"/>
+    <path d="M4 162C77 171 84 112 151 143S240 240 304 142S393 94 487 134"/>
+    <path d="M4 163C77 171 84 117 151 147S240 237 304 138S393 95 487 135"/>
+    <path d="M4 163C77 172 84 123 151 152S240 233 304 134S393 96 487 136"/>
+    <path d="M4 164C77 173 84 128 151 156S240 229 304 130S393 97 487 137"/>
+    <path d="M4 164C77 174 84 133 151 160S240 225 304 126S393 99 487 138"/>
+    <path d="M4 165C77 174 84 138 151 164S240 222 304 122S393 100 487 139"/>
+    <path d="M4 165C77 175 84 143 151 168S240 218 304 118S393 101 487 140"/>
+  </g>
+  <g fill="#1d5083">
+    <circle cx="47" cy="103" r="3"/><circle cx="216" cy="37" r="4"/><circle cx="183" cy="230" r="5"/>
+    <circle cx="339" cy="253" r="3.5"/><circle cx="444" cy="98" r="4"/><circle cx="88" cy="205" r="3"/>
+  </g>
+  <g fill="#269890">
+    <circle cx="59" cy="218" r="3"/><circle cx="303" cy="101" r="5"/><circle cx="411" cy="186" r="5"/>
+    <circle cx="454" cy="204" r="3"/><circle cx="355" cy="33" r="2"/><circle cx="158" cy="265" r="2.5"/>
+  </g>
+  <g stroke="#163d6d" stroke-width="2.6">
+    <circle cx="256" cy="148" r="29" fill="#fff"/>
+    <rect x="240" y="136" width="32" height="24" rx="3.5"/>
+    <path d="M253 143l8 5-8 5z" fill="#163d6d" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="127" cy="121" r="23" stroke="#2d889b" fill="#fff"/>
+    <path d="M114 119v5m6-10v14m7-19v24m7-18v12m6-8v4" stroke="#207b90"/>
+    <circle cx="372" cy="61" r="23" fill="#fff" stroke="#23587f"/>
+    <path d="M361 55q0-3 4-3h14q4 0 4 3v9q0 3-4 3h-8l-7 6v-6q-3 0-3-3z" stroke="#23587f" stroke-width="2"/>
+    <path d="M367 60h.1m4.9 0h.1m4.9 0h.1" stroke="#23587f"/>
+  </g>
+</svg>

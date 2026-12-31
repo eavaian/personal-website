@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none">
+  <title>Pairwise comparisons of two images</title>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#364980" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#eff1fc" d="M0 0h320v192H0z"/>
+  <path fill="url(#grid)" d="M18 18h284v156H18z"/>
+  <g stroke="#364980" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+    <g fill="white">
+      <rect x="42" y="42" width="102" height="100" rx="5"/>
+      <rect x="176" y="42" width="102" height="100" rx="5"/>
+    </g>
+    <path d="M54 111V55h78v56zm134 0V55h78v56z" fill="#eff1fc" stroke="none"/>
+    <g fill="#8395cd" stroke="none">
+      <path d="M54 111l29-40 19 25 13-13 17 28Zm134 0 19-24 15 9 18-29 26 44Z"/>
+      <circle cx="114" cy="69" r="7"/><circle cx="202" cy="68" r="7"/>
+    </g>
+    <path d="M55 125h45m88 0h57" stroke-width="4"/>
+    <circle cx="160" cy="91" r="20" fill="#364980"/>
+    <path d="M147 91h26m-21-5-5 5 5 5m16-10 5 5-5 5" stroke="white"/>
+    <circle cx="93" cy="158" r="6" fill="#364980"/><circle cx="227" cy="158" r="6" fill="#fff"/>
+  </g>
+</svg>
